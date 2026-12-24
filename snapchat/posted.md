@@ -7,3 +7,10 @@
 | 2026-12-23 | Rolex Oyster Perpetual 36, coral red dial | 126000-0007 | OP Red 126000 | Posted: Public Story 7 days (126000 · 36mm, 2022 Brand New, no price) + Public Profile |
 | 2026-12-23 | Rolex Oyster Perpetual 36, candy pink dial | 126000-0008 | OP Pink 126000 | Posted: Public Story 7 days (126000 · 36mm, 2026 Brand New, 33,000 QR) + Public Profile |
 | 2026-12-23 | Rolex Oyster Perpetual 36, lavender dial | 126000-0013 | OP Lavender 126000 | Posted: Public Story 7 days (126000 · 36mm, 2026 Brand New, 30,000 QR) + Public Profile |
+| 2026-12-24 | Cartier Santos, brown dial | n/a (wanted) | WANTED / Large Size (text on image) | Posted: 7-day Public Story only |
+| 2026-12-24 | Cartier Pasha skeleton, black strap | not given | Osama's own image | Posted: 7-day Public Story only |
+| 2026-12-24 | Datejust 31mm, diamond bezel, mother of pearl | not given | Osama's own image | Posted: 7-day Public Story only |
+| 2026-12-24 | GMT-Master II Sprite, Jubilee | not given | Osama's own image | Posted: 7-day Public Story only |
+| 2026-12-24 | Datejust blue index dial, Jubilee | not given | Osama's own image | Posted: 7-day Public Story only |
+| 2026-12-24 | Blue and yellow octagonal pocket watch | not given | Osama's own image | Posted: 7-day Public Story only |
+| 2026-12-24 | Submariner Date, black | not given | Osama's own image | Posted: 7-day Public Story only |
