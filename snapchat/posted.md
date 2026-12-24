@@ -17,6 +17,6 @@
 | 2026-12-24 | Rolex Submariner Date 41, black dial and bezel, Oyster | 126610LN-0001 | Submariner Date 126610LN | Posted: Public Profile only |
 | 2026-12-24 | Rolex Land-Dweller 40, white dial | 127334-0001 | Land-Dweller White 127334 | Posted: Public Profile only |
 | 2026-12-24 | Rolex GMT-Master II 40, grey and black bezel, Jubilee | 126710GRNR-0003 | GMT Bruce Wayne 126710GRNR | Posted: Public Profile only |
-| 2026-12-24 | Rolex Submariner Date 41 (By Order, check for Availability on image) | 126610LN-0001 | By Order Submariner Date 126610LN | Ready: Public Profile only |
-| 2026-12-24 | Rolex Land-Dweller 40, white dial (By Order on image) | 127334-0001 | By Order Land-Dweller White 127334 | Ready: Public Profile only |
-| 2026-12-24 | Rolex GMT-Master II 40, Jubilee (Order Yours on image) | 126710GRNR-0003 | Order Yours GMT Bruce Wayne 126710GRNR | Ready: Public Profile only |
+| 2026-12-24 | Rolex Submariner Date 41 (By Order, check for Availability on image) | 126610LN-0001 | By Order Submariner Date 126610LN | Posted: Public Profile only (trial of 3 phrases) |
+| 2026-12-24 | Rolex Land-Dweller 40, white dial (By Order on image) | 127334-0001 | By Order Land-Dweller White 127334 | Posted: Public Profile only (trial of 3 phrases) |
+| 2026-12-24 | Rolex GMT-Master II 40, Jubilee (Order Yours on image) | 126710GRNR-0003 | Order Yours GMT Bruce Wayne 126710GRNR | Posted: Public Profile only (trial of 3 phrases) |
