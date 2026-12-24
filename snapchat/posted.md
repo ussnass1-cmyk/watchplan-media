@@ -25,3 +25,23 @@
 | 2026-12-24 | Rolex Land-Dweller 40, white dial (By Order, check for Availability, larger text) | 127334-0001 | (no headline) | Posted: Public Profile only |
 | 2026-12-24 | Rolex GMT-Master II 40, Jubilee (By Order, check for Availability, larger text) | 126710GRNR-0003 | (no headline) | Posted: Public Profile only |
 | 2026-12-24 | Older saved copies of 126610LN, 127334 and 126710GRNR (8 snaps) | - | - | Deleted from the profile, one of each kept |
+| 2026-12-24 | Oyster Perpetual Yellow (By Order, check for Availability) | 126000 | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Oyster Perpetual Red (By Order, check for Availability) | 126000 | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Oyster Perpetual Pink (By Order, check for Availability) | 126000 | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Oyster Perpetual Lavender (By Order, check for Availability) | 126000 | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Daytona Panda (By Order, check for Availability) | 126500LN | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | GMT-Master II Sprite (By Order, check for Availability) | 126720VTNR | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Royal Oak Blue (By Order, check for Availability) | 15510ST | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Datejust Wimbledon (By Order, check for Availability) | 126334 | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Oyster Perpetual Jubilee (By Order, check for Availability) | 134300 | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Richard Mille RM 11-03 (By Order, check for Availability) | RM 11-03 | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Cartier Tank Must (By Order, check for Availability) | WSTA0055 | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Royal Oak Chronograph (By Order, check for Availability) | 26240ST | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Richard Mille RM 005 White Gold (By Order, check for Availability) | RM 005 | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Patek Nautilus Chronograph (By Order, check for Availability) | 5980/1AR-001 | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Daytona Turquoise (By Order, check for Availability) | 126518LN | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Cartier Santos (By Order, check for Availability) | WSSA0055 | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Tudor Black Bay 58 (By Order, check for Availability) | M7939A1A0RU | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Datejust 31 MOP (By Order, check for Availability) | 278273 | (no headline) | Posted: Public Profile only |
+| 2026-12-24 | Old saved copies of the 18 watches above | - | - | 15 deleted after the new ones were live; the old Santos, Black Bay 58 and Datejust 31 copies were already gone |
+| 2026-12-24 | Day-Date 36 green Arabic dial (old saved snap) | - | - | Found gone from the profile; not deleted by this task, no By Order version made |
