@@ -45,3 +45,6 @@
 | 2026-12-24 | Datejust 31 MOP (By Order, check for Availability) | 278273 | (no headline) | Posted: Public Profile only |
 | 2026-12-24 | Old saved copies of the 18 watches above | - | - | 15 deleted after the new ones were live; the old Santos, Black Bay 58 and Datejust 31 copies were already gone |
 | 2026-12-24 | Day-Date 36 green Arabic dial (old saved snap) | - | - | Found gone from the profile; not deleted by this task, no By Order version made |
+| 2026-12-24 | Vacheron Constantin triple calendar (wanted), mirrored from the Instagram Story | 3110V/000A-B425 | WANTED! (text on image) | Posted: 7-day Public Story only |
+| 2026-12-24 | Hublot Spirit of Big Bang, skeleton dial (Osama's own photo), mirrored from the Instagram Story | not given | How beautiful is the Spirit Bang (text on image) | Posted: 7-day Public Story only |
+| 2026-12-24 | 21 By Order watches (Spotlight) | see spotlight/queue.md | caption, no headline | 1 posted to Spotlight, 20 scheduled 3 a day until 2026-12-30 |
