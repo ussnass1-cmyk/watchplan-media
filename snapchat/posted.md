@@ -48,3 +48,7 @@
 | 2026-12-24 | Vacheron Constantin triple calendar (wanted), mirrored from the Instagram Story | 3110V/000A-B425 | WANTED! (text on image) | Posted: 7-day Public Story only |
 | 2026-12-24 | Hublot Spirit of Big Bang, skeleton dial (Osama's own photo), mirrored from the Instagram Story | not given | How beautiful is the Spirit Bang (text on image) | Posted: 7-day Public Story only |
 | 2026-12-24 | 21 By Order watches (Spotlight) | see spotlight/queue.md | caption, no headline | 1 posted to Spotlight, 20 scheduled 3 a day until 2026-12-30 |
+| 2026-12-25 | Rolex Submariner Date, black (Osama's own photo), mirrored from the Instagram Story | not given | 2026 Brand New, 50,000 Qr (text on image) | Posted: 7-day Public Story only |
+| 2026-12-25 | Rolex Land-Dweller, white dial (Osama's own photo), mirrored from the Instagram Story | 127334 (on the card in the photo) | Brand New 2026 (text on image) | Posted: 7-day Public Story only |
+| 2026-12-25 | Rolex Daytona, white dial, black bezel (Osama's own photo), mirrored from the Instagram Story | not given | 2026 Brand New, Wooden Card (text on image) | Posted: 7-day Public Story only |
+| 2026-12-25 | Rolex Datejust two-tone, mother of pearl diamond dial (Osama's own photo), mirrored from the Instagram Story | not given | 2026 Brand New (text on image) | Posted: 7-day Public Story only |
