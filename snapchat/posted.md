@@ -52,3 +52,7 @@
 | 2026-12-25 | Rolex Land-Dweller, white dial (Osama's own photo), mirrored from the Instagram Story | 127334 (on the card in the photo) | Brand New 2026 (text on image) | Posted: 7-day Public Story only |
 | 2026-12-25 | Rolex Daytona, white dial, black bezel (Osama's own photo), mirrored from the Instagram Story | not given | 2026 Brand New, Wooden Card (text on image) | Posted: 7-day Public Story only |
 | 2026-12-25 | Rolex Datejust two-tone, mother of pearl diamond dial (Osama's own photo), mirrored from the Instagram Story | not given | 2026 Brand New (text on image) | Posted: 7-day Public Story only |
+| 2026-12-26 | Rolex Oyster Perpetual 36, lavender dial (Osama's own photo), mirrored from the Instagram Story | not given | Available, 36mm, 2026 Brand New, 29,500 Qr Only (text on image) | Posted: 7-day Public Story only |
+| 2026-12-26 | Tudor, light blue dial, steel bezel (wanted), mirrored from the Instagram Story | not given | WANTED (text on image) | Posted: 7-day Public Story only |
+| 2026-12-26 | Rolex Oyster Perpetual 36, yellow dial (Osama's own photo), mirrored from the Instagram Story | not given | 36mm, 2022 Brand New (text on image) | Posted: 7-day Public Story only |
+| 2026-12-26 | Rolex Oyster Perpetual 36, red dial (Osama's own photo), mirrored from the Instagram Story | not given | 36mm, Brand New 2022 (text on image) | Posted: 7-day Public Story only |
