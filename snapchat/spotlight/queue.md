@@ -25,3 +25,4 @@
 | 19 | datejust31_mop_278273 | رولكس ديت جست 31 صدف ✨ حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #datejust #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 13:00 |
 | 20 | submariner_date_126610LN | رولكس صبمارينر السوداء 🖤 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #submariner #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 18:00 |
 | 21 | op36_lavender_126000 | رولكس أويستر لافندر 💜 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #oysterperpetual #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 21:00 |
+| 22 | tudor_bb54_lagoon_blue_M79000 | تيودور بلاك باي 54 بالأزرق الفاتح 🩵 حسب الطلب ⌚ ساعات أصلية في الدوحة #tudor #blackbay54 #watches #luxurywatches #ساعات #قطر | Ready, waiting for Osama's OK |
