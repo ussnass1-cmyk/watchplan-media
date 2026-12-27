@@ -14,7 +14,7 @@
 | 8 | cartier_santos_green_WSSA0055 | كارتييه سانتوس خضراء بأرقام عربية 💚 حسب الطلب ⌚ ساعات أصلية في الدوحة #cartier #santos #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-26 18:00 |
 | 9 | op36_yellow_126000 | رولكس أويستر الصفراء 💛 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #oysterperpetual #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-26 21:00 |
 | 10 | land_dweller_white_127334 | رولكس لاند دويلر البيضاء 🤍 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #landdweller #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-27 13:00 |
-| 11 | tudor_bb58_burgundy_M7939A1A0RU | تيودور بلاك باي 58 العنابية 🍷 حسب الطلب ⌚ ساعات أصلية في الدوحة #tudor #blackbay58 #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-27 18:00 |
+| 11 | tudor_bb58_burgundy_M7939A1A0RU | تيودور بلاك باي 58 العنابية 🍷 حسب الطلب ⌚ ساعات أصلية في الدوحة #tudor #blackbay58 #watches #luxurywatches #ساعات #قطر | Posted 2026-12-27 (scheduled 18:00, seen live) |
 | 12 | op36_pink_126000 | رولكس أويستر الوردية 🩷 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #oysterperpetual #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-27 21:00 |
 | 13 | royal_oak_chrono_green_26240ST | رويال أوك كرونوغراف خضراء 💚 حسب الطلب ⌚ ساعات أصلية في الدوحة #audemarspiguet #royaloak #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-28 13:00 |
 | 14 | wimbledon_126334 | رولكس ديت جست ويمبلدون 🎾 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #datejust #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-28 18:00 |
@@ -25,3 +25,4 @@
 | 19 | datejust31_mop_278273 | رولكس ديت جست 31 صدف ✨ حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #datejust #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 13:00 |
 | 20 | submariner_date_126610LN | رولكس صبمارينر السوداء 🖤 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #submariner #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 18:00 |
 | 21 | op36_lavender_126000 | رولكس أويستر لافندر 💜 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #oysterperpetual #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 21:00 |
+| 22 | tudor_bb54_lagoon_blue_M79000 | تيودور بلاك باي 54 بالأزرق الفاتح 🩵 حسب الطلب ⌚ ساعات أصلية في الدوحة #tudor #blackbay54 #watches #luxurywatches #ساعات #قطر | Posted 2026-12-27 |

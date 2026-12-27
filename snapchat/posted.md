@@ -48,3 +48,5 @@
 | 2026-12-24 | Vacheron Constantin triple calendar (wanted), mirrored from the Instagram Story | 3110V/000A-B425 | WANTED! (text on image) | Posted: 7-day Public Story only |
 | 2026-12-24 | Hublot Spirit of Big Bang, skeleton dial (Osama's own photo), mirrored from the Instagram Story | not given | How beautiful is the Spirit Bang (text on image) | Posted: 7-day Public Story only |
 | 2026-12-24 | 21 By Order watches (Spotlight) | see spotlight/queue.md | caption, no headline | 1 posted to Spotlight, 20 scheduled 3 a day until 2026-12-30 |
+| 2026-12-27 | Tudor Black Bay 54 Lagoon Blue, 37mm (By Order, check for Availability) | M79000-0001 | (no headline) | Posted: Public Profile only |
+| 2026-12-27 | Tudor Black Bay 54 Lagoon Blue (Spotlight) | M79000-0001 | caption in spotlight/queue.md, no headline | Posted to Spotlight |
