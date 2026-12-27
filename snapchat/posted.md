@@ -56,3 +56,8 @@
 | 2026-12-26 | Tudor, light blue dial, steel bezel (wanted), mirrored from the Instagram Story | not given | WANTED (text on image) | Posted: 7-day Public Story only |
 | 2026-12-26 | Rolex Oyster Perpetual 36, yellow dial (Osama's own photo), mirrored from the Instagram Story | not given | 36mm, 2022 Brand New (text on image) | Posted: 7-day Public Story only |
 | 2026-12-26 | Rolex Oyster Perpetual 36, red dial (Osama's own photo), mirrored from the Instagram Story | not given | 36mm, Brand New 2022 (text on image) | Posted: 7-day Public Story only |
+| 2026-12-27 | Rolex Submariner Date, black (Osama's own photo), mirrored from the Instagram Story | not given | Available in Dubai, 49,000 Qr, Watch & Card, 2026 Brand New (text on image) | Posted: 7-day Public Story only |
+| 2026-12-27 | Rolex Datejust 31, green Roman dial, diamond bezel, two-tone (Osama's own photo), mirrored from the Instagram Story | not given | 31mm, 1 of the Most Wanted Lady Watches (text on image) | Posted: 7-day Public Story only |
+| 2026-12-27 | Rolex Datejust pair, green dials (Osama's own photo), mirrored from the Instagram Story | not given | His & Her, Available (text on image) | Posted: 7-day Public Story only |
+| 2026-12-27 | Rolex Oyster Perpetual 31, pink dial (Osama's own photo), mirrored from the Instagram Story | not given | 31mm, 2026 Brand New, 33,500 Qr, By Order (text on image) | Posted: 7-day Public Story only |
+| 2026-12-27 | Rolex Oyster Perpetual 36, pink dial (Osama's own photo), mirrored from the Instagram Story | not given | 36mm, 2026 Brand New, 32,500 Qr (text on image) | Posted: 7-day Public Story only |
