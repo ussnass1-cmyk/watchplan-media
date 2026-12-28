@@ -26,3 +26,6 @@
 | 20 | submariner_date_126610LN | رولكس صبمارينر السوداء 🖤 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #submariner #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 18:00 |
 | 21 | op36_lavender_126000 | رولكس أويستر لافندر 💜 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #oysterperpetual #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 21:00 |
 | 22 | tudor_bb54_lagoon_blue_M79000 | تيودور بلاك باي 54 بالأزرق الفاتح 🩵 حسب الطلب ⌚ ساعات أصلية في الدوحة #tudor #blackbay54 #watches #luxurywatches #ساعات #قطر | Posted 2026-12-27 |
+| 23 | cartier_santos_green_WSSA0062 | كارتييه سانتوس الخضراء 💚 حسب الطلب ⌚ ساعات أصلية في الدوحة #cartier #santos #watches #luxurywatches #ساعات #قطر | Ready, not posted yet |
+| 24 | cartier_santos_white_WSSA0018 | كارتييه سانتوس البيضاء الكلاسيكية 🤍 حسب الطلب ⌚ ساعات أصلية في الدوحة #cartier #santos #watches #luxurywatches #ساعات #قطر | Ready, not posted yet |
+| 25 | submariner_green_126610LV | رولكس صبمارينر بالإطار الأخضر 💚 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #submariner #watches #luxurywatches #ساعات #قطر | Ready, not posted yet |
