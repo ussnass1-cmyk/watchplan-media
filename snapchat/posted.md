@@ -66,3 +66,6 @@
 | 2026-12-27 | Tudor Black Bay 54 Lagoon Blue, 37mm (By Order, check for Availability) | M79000-0001 | (no headline) | Posted: Public Profile only |
 | 2026-12-27 | Tudor Black Bay 54 Lagoon Blue (Spotlight) | M79000-0001 | caption in spotlight/queue.md, no headline | Posted to Spotlight |
 | 2026-12-28 | Brand graphic: handshake, black-to-navy (no watch), mirrored from the Instagram Story | not given | المصدر الموثوق (text on image) | Posted: 7-day Public Story only |
+| 2026-12-28 | Cartier Santos Large, green dial (By Order, check for Availability) | WSSA0062 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
+| 2026-12-28 | Cartier Santos Large, silvered white dial (By Order, check for Availability) | WSSA0018 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
+| 2026-12-28 | Rolex Submariner Date 41, green bezel (By Order, check for Availability) | 126610LV-0002 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |

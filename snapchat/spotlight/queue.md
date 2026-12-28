@@ -1,6 +1,6 @@
 # Spotlight queue
 
-7-second clips of the 22 By Order watches, posted to Spotlight 3 a day (Doha time). Files: Spotlight_{name}.mp4
+7-second clips of the 25 By Order watches, posted to Spotlight 3 a day (Doha time). Files: Spotlight_{name}.mp4
 
 Style since 2026-12-27: the whole watch and all the text are on screen from the first frame to the last, with no opening zoom, because Snapchat takes the thumbnail from the opening. That day every clip was remade this way: the 12 already live were posted again and their old versions deleted, and the 10 scheduled ones were swapped at the same times.
 
@@ -28,3 +28,6 @@ Style since 2026-12-27: the whole watch and all the text are on screen from the 
 | 20 | submariner_date_126610LN | رولكس صبمارينر السوداء 🖤 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #submariner #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 18:00 |
 | 21 | op36_lavender_126000 | رولكس أويستر لافندر 💜 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #oysterperpetual #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 21:00 |
 | 22 | tudor_bb54_lagoon_blue_M79000 | تيودور بلاك باي 54 بالأزرق الفاتح 🩵 حسب الطلب ⌚ ساعات أصلية في الدوحة #tudor #blackbay54 #watches #luxurywatches #ساعات #قطر | Posted 2026-12-27, new version posted 2026-12-27 |
+| 23 | cartier_santos_green_WSSA0062 | كارتييه سانتوس الخضراء 💚 حسب الطلب ⌚ ساعات أصلية في الدوحة #cartier #santos #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-31 13:00 |
+| 24 | cartier_santos_white_WSSA0018 | كارتييه سانتوس البيضاء الكلاسيكية 🤍 حسب الطلب ⌚ ساعات أصلية في الدوحة #cartier #santos #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-31 18:00 |
+| 25 | submariner_green_126610LV | رولكس صبمارينر بالإطار الأخضر 💚 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #submariner #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-31 21:00 |
