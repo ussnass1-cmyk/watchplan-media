@@ -48,8 +48,24 @@
 | 2026-12-24 | Vacheron Constantin triple calendar (wanted), mirrored from the Instagram Story | 3110V/000A-B425 | WANTED! (text on image) | Posted: 7-day Public Story only |
 | 2026-12-24 | Hublot Spirit of Big Bang, skeleton dial (Osama's own photo), mirrored from the Instagram Story | not given | How beautiful is the Spirit Bang (text on image) | Posted: 7-day Public Story only |
 | 2026-12-24 | 21 By Order watches (Spotlight) | see spotlight/queue.md | caption, no headline | 1 posted to Spotlight, 20 scheduled 3 a day until 2026-12-30 |
+| 2026-12-25 | Rolex Submariner Date, black (Osama's own photo), mirrored from the Instagram Story | not given | 2026 Brand New, 50,000 Qr (text on image) | Posted: 7-day Public Story only |
+| 2026-12-25 | Rolex Land-Dweller, white dial (Osama's own photo), mirrored from the Instagram Story | 127334 (on the card in the photo) | Brand New 2026 (text on image) | Posted: 7-day Public Story only |
+| 2026-12-25 | Rolex Daytona, white dial, black bezel (Osama's own photo), mirrored from the Instagram Story | not given | 2026 Brand New, Wooden Card (text on image) | Posted: 7-day Public Story only |
+| 2026-12-25 | Rolex Datejust two-tone, mother of pearl diamond dial (Osama's own photo), mirrored from the Instagram Story | not given | 2026 Brand New (text on image) | Posted: 7-day Public Story only |
+| 2026-12-26 | Rolex Oyster Perpetual 36, lavender dial (Osama's own photo), mirrored from the Instagram Story | not given | Available, 36mm, 2026 Brand New, 29,500 Qr Only (text on image) | Posted: 7-day Public Story only |
+| 2026-12-26 | Tudor, light blue dial, steel bezel (wanted), mirrored from the Instagram Story | not given | WANTED (text on image) | Posted: 7-day Public Story only |
+| 2026-12-26 | Rolex Oyster Perpetual 36, yellow dial (Osama's own photo), mirrored from the Instagram Story | not given | 36mm, 2022 Brand New (text on image) | Posted: 7-day Public Story only |
+| 2026-12-26 | Rolex Oyster Perpetual 36, red dial (Osama's own photo), mirrored from the Instagram Story | not given | 36mm, Brand New 2022 (text on image) | Posted: 7-day Public Story only |
+| 2026-12-27 | Rolex Submariner Date, black (Osama's own photo), mirrored from the Instagram Story | not given | Available in Dubai, 49,000 Qr, Watch & Card, 2026 Brand New (text on image) | Posted: 7-day Public Story only |
+| 2026-12-27 | Rolex Datejust 31, green Roman dial, diamond bezel, two-tone (Osama's own photo), mirrored from the Instagram Story | not given | 31mm, 1 of the Most Wanted Lady Watches (text on image) | Posted: 7-day Public Story only |
+| 2026-12-27 | Rolex Datejust pair, green dials (Osama's own photo), mirrored from the Instagram Story | not given | His & Her, Available (text on image) | Posted: 7-day Public Story only |
+| 2026-12-27 | Rolex Oyster Perpetual 31, pink dial (Osama's own photo), mirrored from the Instagram Story | not given | 31mm, 2026 Brand New, 33,500 Qr, By Order (text on image) | Posted: 7-day Public Story only |
+| 2026-12-27 | Rolex Oyster Perpetual 36, pink dial (Osama's own photo), mirrored from the Instagram Story | not given | 36mm, 2026 Brand New, 32,500 Qr (text on image) | Posted: 7-day Public Story only |
+| 2026-12-27 | Tudor, burgundy dial and bezel, five-link bracelet (Osama's own photo), mirrored from the Instagram Story | not given | 2026, Like New with Protection Stickers, 13,000 Qr (text on image) | Posted: 7-day Public Story only |
+| 2026-12-28 | Tudor Lagoon Blue, five-link bracelet (Osama's own photo), mirrored from the Instagram Story | not given | Not Available at the boutique! Available at WatchPlan, Lagoon Blue, 2026, Protection Stickers (text on image) | Posted: 7-day Public Story only |
 | 2026-12-27 | Tudor Black Bay 54 Lagoon Blue, 37mm (By Order, check for Availability) | M79000-0001 | (no headline) | Posted: Public Profile only |
 | 2026-12-27 | Tudor Black Bay 54 Lagoon Blue (Spotlight) | M79000-0001 | caption in spotlight/queue.md, no headline | Posted to Spotlight |
+| 2026-12-28 | Brand graphic: handshake, black-to-navy (no watch), mirrored from the Instagram Story | not given | المصدر الموثوق (text on image) | Posted: 7-day Public Story only |
 | 2026-12-28 | Cartier Santos Large, green dial (By Order, check for Availability) | WSSA0062 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
 | 2026-12-28 | Cartier Santos Large, silvered white dial (By Order, check for Availability) | WSSA0018 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
 | 2026-12-28 | Rolex Submariner Date 41, green bezel (By Order, check for Availability) | 126610LV-0002 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
