@@ -63,3 +63,5 @@
 | 2026-12-27 | Rolex Oyster Perpetual 36, pink dial (Osama's own photo), mirrored from the Instagram Story | not given | 36mm, 2026 Brand New, 32,500 Qr (text on image) | Posted: 7-day Public Story only |
 | 2026-12-27 | Tudor, burgundy dial and bezel, five-link bracelet (Osama's own photo), mirrored from the Instagram Story | not given | 2026, Like New with Protection Stickers, 13,000 Qr (text on image) | Posted: 7-day Public Story only |
 | 2026-12-28 | Tudor Lagoon Blue, five-link bracelet (Osama's own photo), mirrored from the Instagram Story | not given | Not Available at the boutique! Available at WatchPlan, Lagoon Blue, 2026, Protection Stickers (text on image) | Posted: 7-day Public Story only |
+| 2026-12-27 | Tudor Black Bay 54 Lagoon Blue, 37mm (By Order, check for Availability) | M79000-0001 | (no headline) | Posted: Public Profile only |
+| 2026-12-27 | Tudor Black Bay 54 Lagoon Blue (Spotlight) | M79000-0001 | caption in spotlight/queue.md, no headline | Posted to Spotlight |
