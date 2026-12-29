@@ -70,3 +70,5 @@
 | 2026-12-28 | Cartier Santos Large, silvered white dial (By Order, check for Availability) | WSSA0018 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
 | 2026-12-28 | Rolex Submariner Date 41, green bezel (By Order, check for Availability) | 126610LV-0002 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
 | 2026-12-29 | Tudor Ranger 39mm, cream dial, steel bracelet (Osama's own photo), mirrored from the Instagram Story | not given | 39mm, 2026 Brand NEW, Dealer Stickers, 10,500 Qr (text on image) | Posted: 7-day Public Story only |
+| 2026-12-29 | Tudor Lagoon Blue, five-link bracelet, 15 s video (Osama's own video), mirrored from the Instagram Story | not given | (no text) | Posted: 7-day Public Story only |
+| 2026-12-29 | Rolex Oyster Perpetual 36, lavender dial, 5 s video (Osama's own), mirrored from the Instagram Story | not given | 36mm, 2026 Brand New, RESERVED (text on image) | Posted: 7-day Public Story only |
