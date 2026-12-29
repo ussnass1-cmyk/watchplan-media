@@ -33,3 +33,9 @@ Watermark since 2026-12-29: the handwritten "Watch Plan" signature, white at 24%
 | 23 | cartier_santos_green_WSSA0062 | كارتييه سانتوس الخضراء 💚 حسب الطلب ⌚ ساعات أصلية في الدوحة #cartier #santos #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-31 13:00, with watermark |
 | 24 | cartier_santos_white_WSSA0018 | كارتييه سانتوس البيضاء الكلاسيكية 🤍 حسب الطلب ⌚ ساعات أصلية في الدوحة #cartier #santos #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-31 18:00, with watermark |
 | 25 | submariner_green_126610LV | رولكس صبمارينر بالإطار الأخضر 💚 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #submariner #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-31 21:00, with watermark |
+
+## Other Spotlights
+
+| Clip | Caption | Status |
+|---|---|---|
+| Rolex Oyster 100 years, 30 s (made in the Create Videos project: posts/2027-01/2027-01-07-rolex-oyster-100-wm.mp4 at commit 790ba53) | 100 سنة على Rolex Oyster 👑 #Rolex #Oyster #ساعات #قطر | Posted 2026-12-29 12:48, with watermark |
