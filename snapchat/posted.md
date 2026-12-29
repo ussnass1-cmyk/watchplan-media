@@ -72,3 +72,6 @@
 | 2026-12-29 | Tudor Ranger 39mm, cream dial, steel bracelet (Osama's own photo), mirrored from the Instagram Story | not given | 39mm, 2026 Brand NEW, Dealer Stickers, 10,500 Qr (text on image) | Posted: 7-day Public Story only |
 | 2026-12-29 | Tudor Lagoon Blue, five-link bracelet, 15 s video (Osama's own video), mirrored from the Instagram Story | not given | (no text) | Posted: 7-day Public Story only |
 | 2026-12-29 | Rolex Oyster Perpetual 36, lavender dial, 5 s video (Osama's own), mirrored from the Instagram Story | not given | 36mm, 2026 Brand New, RESERVED (text on image) | Posted: 7-day Public Story only |
+| 2026-12-29 | Tudor, black dial and bezel, five-link bracelet (Osama's own design), mirrored from the Instagram Story | not given | WANTED, New or Like New (text on image) | Posted: 7-day Public Story only |
+| 2026-12-29 | Rolex Datejust two-tone, jubilee-pattern dial with diamonds (Osama's own photo), mirrored from the Instagram Story | not given | Sourced & Sold (text on image) | Posted: 7-day Public Story only |
+| 2026-12-29 | Rolex Oyster Perpetual 36, pink dial, 10 s video (Osama's own), mirrored from the Instagram Story | not given | 36mm, Brand New 2026, 33,000 Qr (text on image) | Posted: 7-day Public Story only |
