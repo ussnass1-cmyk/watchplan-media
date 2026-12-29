@@ -75,3 +75,4 @@
 | 2026-12-29 | Tudor, black dial and bezel, five-link bracelet (Osama's own design), mirrored from the Instagram Story | not given | WANTED, New or Like New (text on image) | Posted: 7-day Public Story only |
 | 2026-12-29 | Rolex Datejust two-tone, jubilee-pattern dial with diamonds (Osama's own photo), mirrored from the Instagram Story | not given | Sourced & Sold (text on image) | Posted: 7-day Public Story only |
 | 2026-12-29 | Rolex Oyster Perpetual 36, pink dial, 10 s video (Osama's own), mirrored from the Instagram Story | not given | 36mm, Brand New 2026, 33,000 Qr (text on image) | Posted: 7-day Public Story only |
+| 2026-12-29 | Rolex Submariner Date, black dial and bezel, 5 s video (Osama's own), mirrored from the Instagram Story | not given | 2026 Brand NEW, RESERVADO (text on image) | Posted: 7-day Public Story only |
