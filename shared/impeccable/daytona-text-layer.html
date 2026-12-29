@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>63 سنة من الدايتونا</title><style>
+@font-face{font-family:Oswald;font-weight:500;src:url(oswald-latin-500-normal.woff2)}
+@font-face{font-family:Oswald;font-weight:600;src:url(oswald-latin-600-normal.woff2)}
+@font-face{font-family:Plex;font-weight:600;src:url(ibm-plex-sans-arabic-arabic-600-normal.woff2)}
+@font-face{font-family:Plex;font-weight:700;src:url(ibm-plex-sans-arabic-arabic-700-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;position:relative;overflow:hidden;background:#0b0a09;color:#f5f1e8;font-family:Oswald,Plex,sans-serif}
+body.t{background:transparent}
+.c{position:absolute;left:60px;right:60px;text-align:center}
+#year{top:158px;font-size:228px;font-weight:600;line-height:1;direction:ltr;font-variant-numeric:tabular-nums}
+#ref{top:1424px;font-size:68px;font-weight:600;line-height:1;direction:ltr;letter-spacing:.01em}
+#det{top:1508px;font-size:42px;font-weight:500;line-height:1;direction:ltr;color:#d9d1c2}
+#hook{top:190px}#hook h1{font-family:Oswald,Plex;font-size:124px;font-weight:700;line-height:1.1}
+#price{top:1420px;display:flex;justify-content:center;align-items:baseline;gap:120px;direction:ltr;font-size:84px;font-weight:600;line-height:1}
+#price span{display:block;font-size:42px;font-weight:500;margin-bottom:14px;color:#d9d1c2}
+#price div+div{color:#e8bd66}
+#q{top:1412px;font-size:92px;font-weight:700;line-height:1.15;font-family:Oswald,Plex}
+#tl{position:absolute;left:130px;width:820px;top:1610px;height:90px;direction:ltr}
+#tl i{position:absolute;top:0;width:3px;height:20px;background:#8a8174}
+#tl i.on{background:#e8bd66}
+#base,#prog{position:absolute;left:0;top:18px;height:4px;width:100%;background:#5d564c}
+#prog{background:#e8bd66;transform-origin:left}
+#dot{position:absolute;top:6px;left:-14px;width:28px;height:28px;border-radius:50%;background:#e8bd66}
+#tl b{position:absolute;top:46px;font-size:34px;font-weight:500;line-height:1;color:#d9d1c2}
+</style></head><body>
+<div class="c" id="hook"><h1>بينهم 63 سنة</h1></div>
+<div class="c" id="price"><div><span>1963</span>$210</div><div><span>2026</span>$57,800</div></div>
+<div class="c" id="year">1988</div><div class="c" id="ref">Ref. 16520</div><div class="c" id="det">First automatic</div>
+<div class="c" id="q">أي سنة بتختار؟</div>
+<div id="tl"><div id="base"></div><div id="prog"></div><b style="left:0">1963</b><b style="right:0">2026</b><div id="dot"></div></div>
+<script>
+const D=[[2.6,1963,'6239','The first Daytona'],[3.4,1965,'6240','Screw-down pushers'],[3.8,1968,'6239','“Paul Newman” dial'],[4.6,1970,'6262','“Paul Newman” dial'],[5,1970,'6264','Hand-wound'],[5.4,1971,'6263','Black bezel'],[5.8,1971,'6265','Steel bezel'],[6.2,1971,'6265','Yellow gold'],[6.6,1988,'16520','First automatic'],[7.4,1988,'16528','Yellow gold'],[7.8,2000,'116520','In-house calibre 4130'],[8.2,2012,'116598RBOW','The Rainbow'],[8.6,2013,'116506','Platinum, 50 years'],[9,2016,'116500LN','Ceramic bezel'],[9.4,2016,'116500LN','Black dial'],[9.8,2016,'116508','Green dial'],[10.2,2017,'116515LN','Oysterflex strap'],[10.6,2018,'116595RBOW','Everose Rainbow'],[11.4,2021,'116505','Meteorite dial'],[11.8,2023,'126500LN','Calibre 4131'],[12.2,2023,'126503','Steel & gold'],[12.6,2023,'126506','Platinum'],[13,2023,'126529LN','Le Mans'],[13.4,2024,'126579RBR','Mother-of-pearl'],[13.8,2024,'126589RBR','Mother-of-pearl'],[14.2,2025,'126518LN','Turquoise dial'],[15.2,2026,'126502','']];
+const $=s=>document.getElementById(s),p=y=>(y-1963)/63;
+[...new Set(D.map(d=>d[1]))].forEach(y=>{const i=document.createElement('i');i.style.left=p(y)*100+'%';i.dataset.y=y;$('tl').insertBefore(i,$('base'))});
+window.seek=f=>{const t=f/30,show=(id,v)=>$(id).style.visibility=v?'visible':'hidden';
+ const F=D.map(d=>Math.round(d[0]*30));let k=-1;F.forEach((x,i)=>{if(f>=x)k=i});
+ const intro=k<0,dark=f>=439&&f<456,q=f>=475;
+ show('hook',intro);show('price',intro);show('year',!intro&&!dark);show('ref',!intro&&!dark&&!q);show('det',!intro&&!dark&&!q);show('q',q);
+ const d=D[Math.max(k,0)];$('year').textContent=d[1];$('ref').textContent='Ref. '+d[2];$('det').textContent=d[3];
+ let a=k>0?p(D[k-1][1]):0,b=intro?0:p(d[1]),u=intro?1:Math.min(1,(f-F[k])/7),e=1-Math.pow(1-u,4),x=a+(b-a)*e;
+ if(dark){x=p(2025)}
+ $('prog').style.transform='scaleX('+x+')';$('dot').style.transform='translateX('+x*820+'px)';
+ document.querySelectorAll('#tl i').forEach(i=>i.className=p(+i.dataset.y)<=x+.001?'on':'');
+ const qe=q?1-Math.pow(1-Math.min(1,(f-475)/12),4):1;$('q').style.clipPath='inset(-40% 0 -70% '+(1-qe)*100+'%)';
+};seek(210);
+if(location.hash==="#play"){const t0=performance.now();(function r(){seek(Math.floor((performance.now()-t0)/1000*30)%528);requestAnimationFrame(r)})()}
+</script></body></html>
