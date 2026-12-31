@@ -36,5 +36,5 @@ Watermark since 2026-12-29: the handwritten "Watch Plan" signature, white at 24%
 | 26 | datejust41_green_ombre_126300 | رولكس ديت جست 41 بميناء أخضر متدرّج 💚 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #datejust #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-31 15:30, with watermark |
 | 27 | tudor_chrono_flamingo_blue_M79360N-0024 | تيودور كرونو فلامينغو بلو 🩵 حسب الطلب ⌚ ساعات أصلية في الدوحة #tudor #blackbaychrono #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-31 19:30, with watermark |
 | 28 | vacheron_222_blue_4200H-222A-B934 | فاشرون كونستانتين 222 الزرقاء 💙 حسب الطلب ⌚ ساعات أصلية في الدوحة #vacheronconstantin #vc222 #watches #luxurywatches #ساعات #قطر | Scheduled 2027-01-01 13:00, with watermark |
-| 29 | tudor_chrono_pink_M79360N-0019 | تيودور كرونو الوردية 🩷 حسب الطلب ⌚ ساعات أصلية في الدوحة #tudor #blackbaychrono #watches #luxurywatches #ساعات #قطر | Scheduled 2027-01-01 18:00, with watermark |
+| 29 | tudor_chrono_pink_M79360N-0019 | تيودور كرونو الوردية 🩷 حسب الطلب ⌚ ساعات أصلية في الدوحة #tudor #blackbaychrono #watches #luxurywatches #ساعات #قطر | Posted 2026-12-31 (moved up from 1 January at Osama's request), with watermark |
 | 30 | yachtmaster42_titanium_226627 | رولكس يخت ماستر 42 تيتانيوم 🖤 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #yachtmaster #watches #luxurywatches #ساعات #قطر | Scheduled 2027-01-02 18:00, with watermark |

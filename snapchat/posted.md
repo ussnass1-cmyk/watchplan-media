@@ -73,5 +73,5 @@
 | 2026-12-31 | Rolex Datejust 41, green ombré dial, smooth bezel, Jubilee (By Order, check for Availability) | 126300-0026 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
 | 2026-12-31 | Tudor Black Bay Chrono Flamingo Blue 41mm (By Order, check for Availability) | M79360N-0024 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
 | 2027-01-01 | Vacheron Constantin Historiques 222, steel, blue dial, 37mm (By Order, check for Availability) | 4200H/222A-B934 | (no headline) | Planned for 1 Jan 12:00, not posted yet: Public Profile only; Spotlight in spotlight/queue.md |
-| 2027-01-01 | Tudor Black Bay Chrono Pink 41mm (By Order, check for Availability) | M79360N-0019 | (no headline) | Planned for 1 Jan 12:00, not posted yet: Public Profile only; Spotlight in spotlight/queue.md |
+| 2026-12-31 | Tudor Black Bay Chrono Pink 41mm (By Order, check for Availability) | M79360N-0019 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
 | 2027-01-02 | Rolex Yacht-Master 42 titanium (By Order, check for Availability) | 226627-0001 | (no headline) | Planned for 2 Jan 12:00, not posted yet: Public Profile only; Spotlight in spotlight/queue.md |
