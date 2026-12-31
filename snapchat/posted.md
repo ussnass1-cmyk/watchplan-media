@@ -81,3 +81,6 @@
 | 2026-12-31 | Cartier Pasha, skeleton dial, black strap (Osama's own photo), mirrored from the Instagram Story | not given | 2023 Like NEW, 47,000 Qr, Very Rare Piece (text on image) | Posted: 7-day Public Story only |
 | 2026-12-31 | Rolex GMT-Master II, green and black bezel, Jubilee (Osama's own photo), mirrored from the Instagram Story | not given | 2026 Used, 59,500 Qr (text on image) | Posted: 7-day Public Story only |
 | 2026-12-31 | Rolex Datejust Wimbledon, smooth bezel, Oyster bracelet (Osama's own photo), mirrored from the Instagram Story | not given | 2025 Mint Condition, 35,500 Qr (text on image) | Posted: 7-day Public Story only |
+| 2026-12-31 | Tudor, burgundy dial and bezel, five-link bracelet, on hand (Osama's own photo), mirrored from the Instagram Story | not given | (no text) | Posted: 7-day Public Story only |
+| 2026-12-31 | Rolex Oyster Perpetual 36, pink dial, 5 s video (Osama's own), mirrored from the Instagram Story | not given | 2026, 36mm Brand New, SOLD OUT (text on image) | Posted: 7-day Public Story only |
+| 2026-12-31 | Rolex Oyster Perpetual 41, green dial (Osama's own photo), mirrored from the Instagram Story | 134300 | 41mm, New Ref: 134300, Wooden Card & Tag, Brand New 2026, 35,000 Qr (text on image) | Posted: 7-day Public Story only |
