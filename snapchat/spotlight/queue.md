@@ -6,6 +6,14 @@ Style since 2026-12-27: the whole watch and all the text are on screen from the 
 
 Watermark since 2026-12-29: the handwritten "Watch Plan" signature, white at 24%, five times on one line across the full width and vertically centred, always behind the watch and the text. The nine clips scheduled for 29, 30 and 31 December were uploaded again with it at the same times, and the copies without it were cancelled. Clips posted before that do not have it.
 
+## Other Spotlights
+
+| Clip | Caption | Status |
+|---|---|---|
+| Rolex Oyster 100 years, 30 s (made in the Create Videos project: posts/2027-01/2027-01-07-rolex-oyster-100-wm.mp4 at commit 790ba53) | 100 سنة على Rolex Oyster 👑 #Rolex #Oyster #ساعات #قطر | Posted 2026-12-29 12:48, with watermark |
+
+## By Order queue
+
 | # | Clip | Caption | Status |
 |---|---|---|---|
 | 1 | daytona_turquoise_126518LN | رولكس دايتونا بميناء تركوازي 🩵 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #daytona #watches #luxurywatches #ساعات #قطر | Posted 2026-12-24, new version posted 2026-12-27 |
@@ -23,12 +31,12 @@ Watermark since 2026-12-29: the handwritten "Watch Plan" signature, white at 24%
 | 13 | royal_oak_chrono_green_26240ST | رويال أوك كرونوغراف خضراء 💚 حسب الطلب ⌚ ساعات أصلية في الدوحة #audemarspiguet #royaloak #watches #luxurywatches #ساعات #قطر | Posted 2026-12-28 13:00 |
 | 14 | wimbledon_126334 | رولكس ديت جست ويمبلدون 🎾 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #datejust #watches #luxurywatches #ساعات #قطر | Posted 2026-12-28 18:00 |
 | 15 | cartier_tank_must_WSTA0055 | كارتييه تانك مست الزرقاء 💙 حسب الطلب ⌚ ساعات أصلية في الدوحة #cartier #tankmust #watches #luxurywatches #ساعات #قطر | Posted 2026-12-28 21:00 |
-| 16 | gmt_bruce_wayne_126710GRNR | رولكس GMT بروس واين 🦇 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #gmtmaster #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-29 13:00, with watermark |
-| 17 | op36_red_126000 | رولكس أويستر الحمراء ❤️ حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #oysterperpetual #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-29 18:00, with watermark |
-| 18 | rm005_white_gold | ريتشارد ميل RM 005 ذهب أبيض ⚪ حسب الطلب ⌚ ساعات أصلية في الدوحة #richardmille #rm005 #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-29 21:00, with watermark |
-| 19 | datejust31_mop_278273 | رولكس ديت جست 31 صدف ✨ حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #datejust #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 13:00, with watermark |
-| 20 | submariner_date_126610LN | رولكس صبمارينر السوداء 🖤 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #submariner #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 18:00, with watermark |
-| 21 | op36_lavender_126000 | رولكس أويستر لافندر 💜 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #oysterperpetual #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-30 21:00, with watermark |
+| 16 | gmt_bruce_wayne_126710GRNR | رولكس GMT بروس واين 🦇 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #gmtmaster #watches #luxurywatches #ساعات #قطر | Posted 2026-12-29 13:00, with watermark |
+| 17 | op36_red_126000 | رولكس أويستر الحمراء ❤️ حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #oysterperpetual #watches #luxurywatches #ساعات #قطر | Posted 2026-12-29 18:00, with watermark |
+| 18 | rm005_white_gold | ريتشارد ميل RM 005 ذهب أبيض ⚪ حسب الطلب ⌚ ساعات أصلية في الدوحة #richardmille #rm005 #watches #luxurywatches #ساعات #قطر | Posted 2026-12-29 21:00, with watermark |
+| 19 | datejust31_mop_278273 | رولكس ديت جست 31 صدف ✨ حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #datejust #watches #luxurywatches #ساعات #قطر | Posted 2026-12-30 13:00, with watermark |
+| 20 | submariner_date_126610LN | رولكس صبمارينر السوداء 🖤 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #submariner #watches #luxurywatches #ساعات #قطر | Posted 2026-12-30 18:00, with watermark |
+| 21 | op36_lavender_126000 | رولكس أويستر لافندر 💜 حسب الطلب ⌚ ساعات أصلية في الدوحة #rolex #oysterperpetual #watches #luxurywatches #ساعات #قطر | Posted 2026-12-30 21:00, with watermark |
 | 22 | tudor_bb54_lagoon_blue_M79000 | تيودور بلاك باي 54 بالأزرق الفاتح 🩵 حسب الطلب ⌚ ساعات أصلية في الدوحة #tudor #blackbay54 #watches #luxurywatches #ساعات #قطر | Posted 2026-12-27, new version posted 2026-12-27 |
 | 23 | cartier_santos_green_WSSA0062 | كارتييه سانتوس الخضراء 💚 حسب الطلب ⌚ ساعات أصلية في الدوحة #cartier #santos #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-31 13:00, with watermark |
 | 24 | cartier_santos_white_WSSA0018 | كارتييه سانتوس البيضاء الكلاسيكية 🤍 حسب الطلب ⌚ ساعات أصلية في الدوحة #cartier #santos #watches #luxurywatches #ساعات #قطر | Scheduled 2026-12-31 18:00, with watermark |
