@@ -70,3 +70,8 @@
 | 2026-12-28 | Cartier Santos Large, silvered white dial (By Order, check for Availability) | WSSA0018 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
 | 2026-12-28 | Rolex Submariner Date 41, green bezel (By Order, check for Availability) | 126610LV-0002 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
 | 2026-12-29 | Tudor Ranger 39mm, cream dial, steel bracelet (Osama's own photo), mirrored from the Instagram Story | not given | 39mm, 2026 Brand NEW, Dealer Stickers, 10,500 Qr (text on image) | Posted: 7-day Public Story only |
+| 2026-12-31 | Rolex Datejust 41, green ombré dial, smooth bezel, Jubilee (By Order, check for Availability) | 126300-0026 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
+| 2026-12-31 | Tudor Black Bay Chrono Flamingo Blue 41mm (By Order, check for Availability) | M79360N-0024 | (no headline) | Posted: Public Profile only; Spotlight in spotlight/queue.md |
+| 2027-01-01 | Vacheron Constantin Historiques 222, steel, blue dial, 37mm (By Order, check for Availability) | 4200H/222A-B934 | (no headline) | Planned for 1 Jan 12:00, not posted yet: Public Profile only; Spotlight in spotlight/queue.md |
+| 2027-01-01 | Tudor Black Bay Chrono Pink 41mm (By Order, check for Availability) | M79360N-0019 | (no headline) | Planned for 1 Jan 12:00, not posted yet: Public Profile only; Spotlight in spotlight/queue.md |
+| 2027-01-02 | Rolex Yacht-Master 42 titanium (By Order, check for Availability) | 226627-0001 | (no headline) | Planned for 2 Jan 12:00, not posted yet: Public Profile only; Spotlight in spotlight/queue.md |
