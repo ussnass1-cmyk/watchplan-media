@@ -77,3 +77,7 @@
 | 2026-12-29 | Rolex Oyster Perpetual 36, pink dial, 10 s video (Osama's own), mirrored from the Instagram Story | not given | 36mm, Brand New 2026, 33,000 Qr (text on image) | Posted: 7-day Public Story only |
 | 2026-12-29 | Rolex Submariner Date, black dial and bezel, 5 s video (Osama's own), mirrored from the Instagram Story | not given | 2026 Brand NEW, RESERVADO (text on image) | Posted: 7-day Public Story only |
 | 2026-12-30 | Rolex Submariner Date, black, 5 s video (Osama's own), mirrored from the Instagram Story | not given | 2026 Brand NEW, Full Set, SOLD OUT (text on image) | Posted: 7-day Public Story only |
+| 2026-12-31 | Vacheron Constantin triple calendar (wanted), mirrored from the Instagram Story again | 3110V/000A-B425 | WANTED! (text on image) | Posted: 7-day Public Story only |
+| 2026-12-31 | Cartier Pasha, skeleton dial, black strap (Osama's own photo), mirrored from the Instagram Story | not given | 2023 Like NEW, 47,000 Qr, Very Rare Piece (text on image) | Posted: 7-day Public Story only |
+| 2026-12-31 | Rolex GMT-Master II, green and black bezel, Jubilee (Osama's own photo), mirrored from the Instagram Story | not given | 2026 Used, 59,500 Qr (text on image) | Posted: 7-day Public Story only |
+| 2026-12-31 | Rolex Datejust Wimbledon, smooth bezel, Oyster bracelet (Osama's own photo), mirrored from the Instagram Story | not given | 2025 Mint Condition, 35,500 Qr (text on image) | Posted: 7-day Public Story only |
