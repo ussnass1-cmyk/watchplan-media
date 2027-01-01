@@ -1,5 +1,13 @@
 # Spotlight queue
 
+## News clips
+
+| Clip | Caption | Status |
+|---|---|---|
+| rolex_price_rise_2027, 7 s (Snapchat version of posts/2027-01/2027-01-01-rolex-price-rise-2027: all watches, prices and text from the first frame, no outro, with watermark) | رولكس رفعت أسعارها في قطر ٢٠٢٧ 📈 الدايتونا باندا من ٦٣٬٩٠٠ لـ ٧٢٬٣٠٠ ريال #rolex #daytona #watches #luxurywatches #ساعات #قطر | Posted 2027-01-01 19:05, with watermark |
+
+## By Order clips
+
 7-second clips of the 25 By Order watches, posted to Spotlight 3 a day (Doha time). Files: Spotlight_{name}.mp4
 
 Style since 2026-12-27: the whole watch and all the text are on screen from the first frame to the last, with no opening zoom, because Snapchat takes the thumbnail from the opening. That day every clip was remade this way: the 12 already live were posted again and their old versions deleted, and the 10 scheduled ones were swapped at the same times.
