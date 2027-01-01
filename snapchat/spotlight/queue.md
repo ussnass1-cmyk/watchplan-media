@@ -4,7 +4,7 @@
 
 | Clip | Caption | Status |
 |---|---|---|
-| rolex_price_rise_2027, 10 s (Snapchat version of posts/2027-01/2027-01-01-rolex-price-rise-2027: all watches, prices and text from the first frame, no outro, with watermark) | رولكس رفعت أسعارها في قطر ٢٠٢٧ 📈 الدايتونا باندا من ٦٣٬٩٠٠ لـ ٧٢٬٣٠٠ ريال #rolex #daytona #watches #luxurywatches #ساعات #قطر | Ready, waiting for Osama's approval to publish |
+| rolex_price_rise_2027, 7 s (Snapchat version of posts/2027-01/2027-01-01-rolex-price-rise-2027: all watches, prices and text from the first frame, no outro, with watermark) | رولكس رفعت أسعارها في قطر ٢٠٢٧ 📈 الدايتونا باندا من ٦٣٬٩٠٠ لـ ٧٢٬٣٠٠ ريال #rolex #daytona #watches #luxurywatches #ساعات #قطر | Ready, waiting for Osama's approval to publish |
 
 ## By Order clips
 
